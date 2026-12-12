@@ -1,3 +1,5 @@
+> **Archived (2026-12-12).** This repository is superseded by the clinic template that runs the live laserhairkelowna.ca site (Mosijabb/laserhairkelowna.ca). It is kept for history; please don't develop it further.
+
 # Marzi Laser — Kelowna
 
 Static HTML. No npm, no framework, no build step needed to deploy.
